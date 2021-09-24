@@ -46,7 +46,7 @@ Voici un résumé:
 <p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
-![alt_text](images/javaw_HQhtukrICs.png" "image_tooltip")
+![alt_text]("https://raw.githubusercontent.com/nbourre/nbourre.github.io/master/images/javaw_HQhtukrICs.png" "image_tooltip")
 
     6. Dans la liste, recherchez pour STM32L4
     7. Sélectionnez la dernière version de “_STM32Cube MCU Package for STM32L4 series_” \
