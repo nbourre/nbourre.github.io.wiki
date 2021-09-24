@@ -35,18 +35,18 @@ Voici un résumé:
 
 
 1. Téléchargez et installez les outils suivants:
-    1. [STM32CubeMX](https://www.st.com/en/development-tools/stm32cubeide.html#get-software) : Il s’agit du configurateur graphique pour le microcontrôleur (MCU).
-    2. [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html#get-software) : Il s’agit de l’environnement de développement (IDE) basé sur Eclipse
-    3. [STM32CubeProg](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stm32cubeprog.html#get-software) : Il s’agit du logiciel pour téléverser le code compilé sur le MCU.
+    a. [STM32CubeMX](https://www.st.com/en/development-tools/stm32cubeide.html#get-software) : Il s’agit du configurateur graphique pour le microcontrôleur (MCU).
+    b. [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html#get-software) : Il s’agit de l’environnement de développement (IDE) basé sur Eclipse
+    c. [STM32CubeProg](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stm32cubeprog.html#get-software) : Il s’agit du logiciel pour téléverser le code compilé sur le MCU.
 2. Installation du firmware STM32
-    4. Exécutez STM32CubeMX
-    5. Dans le menu “Help”, cliquez sur “_Manage embedded software packages_” \
+    a. Exécutez STM32CubeMX
+    b. Dans le menu “Help”, cliquez sur “_Manage embedded software packages_” \
 
 
 <p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
-![alt_text](images/image1.png "image_tooltip")
+![alt_text](images/javaw_HQhtukrICs.png" "image_tooltip")
 
     6. Dans la liste, recherchez pour STM32L4
     7. Sélectionnez la dernière version de “_STM32Cube MCU Package for STM32L4 series_” \
